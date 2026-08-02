@@ -1,0 +1,91 @@
+# ─────────────────────────────────────────────
+# Android Recovery Solutions — .gitignore
+# ─────────────────────────────────────────────
+
+# ── Python ────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+.env
+.venv
+venv/
+env/
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+
+# ── Backend runtime data (never commit) ───────
+backend/data/
+backend/logs/
+backend/temp/
+backend/reports/
+
+# ── Node / Frontend ───────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/dist-electron/
+frontend/.vite/
+frontend/.eslintcache
+
+# ── Electron build output ─────────────────────
+*.exe
+*.dmg
+*.AppImage
+*.deb
+*.rpm
+*.snap
+frontend/out/
+
+# ── Database files ────────────────────────────
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# ── OS files ─────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / Editor ──────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Logs ──────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Secrets / Keys ───────────────────────────
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets.json
+
+# ── Windows batch / shell scripts ────────────
+*.bat
+*.cmd
+*.sh
+
+# ── Temp / misc ──────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.orig
+.cache/
