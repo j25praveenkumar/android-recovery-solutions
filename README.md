@@ -530,15 +530,9 @@ Pull requests are welcome. For major changes, open an issue first.
 
 ---
 
-## License
-
-MIT — see [LICENSE](LICENSE) file.
-
----
 
 <div align="center">
 
-Built with Python · React · Electron · ADB
 
 **No cloud. No tracking. Your data stays on your machine.**
 
