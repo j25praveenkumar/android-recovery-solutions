@@ -95,59 +95,6 @@ The app is honest about what it can and cannot do based on your device:
 
 ---
 
-## Project Structure
-
-```
-Android Recovery Solutions/
-│
-├── backend/                    Python FastAPI backend
-│   ├── api_server.py           Main entry point — REST + WebSocket server
-│   ├── adb_manager.py          ADB device manager (singleton)
-│   ├── device_engine.py        Device detection + info
-│   ├── root_detector.py        Tier 1/2/3 capability detection
-│   ├── scanner.py              Quick scan + Deep scan engines
-│   ├── classifier.py           File type detection (magic bytes)
-│   ├── analysis_engine.py      Offline rule-based intelligence engine
-│   ├── metadata.py             EXIF + file metadata extraction
-│   ├── preview.py              Thumbnail generation
-│   ├── recovery.py             adb pull + SHA-256 verification
-│   ├── verifier.py             File integrity checker
-│   ├── report.py               Report generator
-│   ├── companion_agent.py      Companion APK manager (Tier 2)
-│   ├── database.py             SQLite async DB + repository pattern
-│   ├── logger.py               Singleton logger
-│   ├── storage_engine.py       Storage stats via ADB
-│   └── requirements.txt        Python dependencies
-│
-├── frontend/                   React + Electron frontend
-│   ├── src/
-│   │   ├── App.tsx             Root component + WebSocket setup
-│   │   ├── components/         All page components
-│   │   │   ├── DevicesPage.tsx
-│   │   │   ├── ScanPage.tsx
-│   │   │   ├── FilesPage.tsx   Present + Recoverable split view
-│   │   │   ├── AnalysisPage.tsx
-│   │   │   ├── RecoveryPage.tsx
-│   │   │   ├── ReportsPage.tsx
-│   │   │   └── SettingsPage.tsx
-│   │   ├── store/appStore.ts   Zustand global state
-│   │   ├── api/client.ts       Axios API client + TypeScript types
-│   │   └── hooks/useWebSocket.ts  WebSocket hook
-│   ├── electron/
-│   │   ├── main.ts             Electron main process
-│   │   └── preload.ts          Context bridge
-│   └── package.json
-│
-├── companion-agent-apk/        Android helper APK (Phase 2)
-├── start-backend.bat           Start Python backend
-├── start-frontend.bat          Start React dev server
-├── start-all.bat               Start both at once
-├── start-electron.bat          Start desktop (Electron) mode
-└── README.md
-```
-
----
-
 # Complete Setup Guide
 
 Follow every step in order. Do not skip.
